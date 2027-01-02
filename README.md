@@ -4,7 +4,7 @@ A collection of my earliest programming projects, experiments and games from whe
 
 These projects reflect my introduction to programming, game development, animations and physics simulations.
 
-I've preserved the original implementations, including different iterations of the same project, as a record of my learning journey.
+I've preserved the original implementations, including different iterations of the same project, as a record of my learning journey and as a reminder to keep being interested in what I like. Also acts like a cool time machine for me. 😅
 
 ## Timeline
 
